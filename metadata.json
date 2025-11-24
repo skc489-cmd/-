@@ -1,0 +1,7 @@
+{
+  "name": "경로당 출석부 (Senior Center Attendance)",
+  "description": "A simple and user-friendly attendance management application for senior centers. It allows for registering members with photos taken on the spot, modifying and deleting member information, and tracking daily attendance. The interface displays the total number of members and the current number of attendees.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
